@@ -4,7 +4,7 @@ import type { ExpoConfig, ConfigContext } from 'expo/config';
     ...config,
     name: 'Kvittr',
     slug: 'kvittr-ccode',
-    version: '1.6.0',
+    version: '1.6.1',
     scheme: 'kvittr',
     orientation: 'portrait',
     icon: './assets/icon.png',
@@ -16,7 +16,7 @@ import type { ExpoConfig, ConfigContext } from 'expo/config';
       supportsTablet: true,
       usesAppleSignIn: true,
       bundleIdentifier: 'app.kvittr',
-      buildNumber: '127',
+      buildNumber: '128',
       backgroundColor: '#0F1729',
       infoPlist: {
         ITSAppUsesNonExemptEncryption: false,
