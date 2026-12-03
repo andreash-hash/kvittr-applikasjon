@@ -14,8 +14,9 @@ import type { ExpoConfig, ConfigContext } from 'expo/config';
     },
     ios: {
       supportsTablet: true,
+      usesAppleSignIn: true,
       bundleIdentifier: 'app.kvittr',
-      buildNumber: '126',
+      buildNumber: '127',
       backgroundColor: '#0F1729',
       infoPlist: {
         ITSAppUsesNonExemptEncryption: false,

@@ -7,6 +7,7 @@ import { Logo } from '@/components/Logo';
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { supabase } from '@/lib/supabase';
+import { AppleSignInButton } from '@/components/AppleSignInButton';
 import { useAuth } from '@/hooks/useAuth';
 import { track } from '@/lib/track';
 
@@ -117,6 +118,13 @@ export default function SignupScreen() {
                 ? 'Kvitteringen din følger med. Legg til e-post og passord for å beholde den.'
                 : 'Lagre kvitteringene dine trygt i skyen'}
             </Text>
+
+            <AppleSignInButton mode="signUp" />
+            <View className="flex-row items-center gap-3 my-6">
+              <View className="flex-1 h-px bg-border" />
+              <Text className="text-muted-foreground text-sm">eller med e-post</Text>
+              <View className="flex-1 h-px bg-border" />
+            </View>
 
             <View className="gap-4">
               <Input

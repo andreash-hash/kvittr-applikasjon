@@ -7,6 +7,7 @@ import { Logo } from '@/components/Logo';
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { supabase } from '@/lib/supabase';
+import { AppleSignInButton } from '@/components/AppleSignInButton';
 
 export default function LoginScreen() {
   const [email, setEmail] = useState('');
@@ -62,6 +63,13 @@ export default function LoginScreen() {
 
             <Text className="text-2xl font-bold text-foreground mb-2">Logg inn</Text>
             <Text className="text-muted-foreground mb-8">Velkommen tilbake til Kvittr</Text>
+
+            <AppleSignInButton mode="signIn" />
+            <View className="flex-row items-center gap-3 my-6">
+              <View className="flex-1 h-px bg-border" />
+              <Text className="text-muted-foreground text-sm">eller med e-post</Text>
+              <View className="flex-1 h-px bg-border" />
+            </View>
 
             <View className="gap-4">
               <Input
